@@ -1,0 +1,22 @@
+{
+  "bankroll": 1000,
+  "minEdge": 0.015,
+  "kellyFraction": 0.25,
+  "maxStake": 0.02,
+  "maxTotalExposure": 0.05,
+  "dailyStop": 0.05,
+  "modelWeight": 0.5,
+  "confirmSeconds": 15,
+  "minMinutesLeft": 2,
+  "maxMinutesLeft": 12,
+  "maxSpread": 0.04,
+  "modelMode": "optimized",
+  "orderMode": "maker",
+  "autoRecord": true,
+  "includeMomentum": true,
+  "includeOrderbook": true,
+  "includeLeadLag": true,
+  "useAutoCalibration": true,
+  "useDrawdownGuard": true,
+  "activeAsset": "BTC"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Raphael",
+  "description": "Live crypto prediction advisor for Kalshi 15-minute markets with volatility modeling, maker/taker edge optimization, Kelly sizing, and walk-forward backtesting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
